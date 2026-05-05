@@ -1,0 +1,72 @@
+[
+  {
+    "question": "What services does the company offer?",
+    "ground_truth_contexts": [
+      "The company offers cloud consulting, software development, and managed infrastructure services."
+    ],
+    "reference_answer": "The company offers cloud consulting, software development, and managed infrastructure services."
+  },
+  {
+    "question": "What is the return policy for digital products?",
+    "ground_truth_contexts": [
+      "Digital products are non-refundable once downloaded or accessed. Physical products may be returned within 30 days."
+    ],
+    "reference_answer": "Digital products are non-refundable once downloaded or accessed."
+  },
+  {
+    "question": "How long does shipping take?",
+    "ground_truth_contexts": [
+      "Standard shipping takes 5-7 business days. Express shipping is available for 2-day delivery at additional cost."
+    ],
+    "reference_answer": "Standard shipping takes 5-7 business days. Express shipping delivers in 2 days."
+  },
+  {
+    "question": "What payment methods are accepted?",
+    "ground_truth_contexts": [
+      "We accept Visa, Mastercard, American Express, PayPal, and bank transfers. Cryptocurrency is not accepted."
+    ],
+    "reference_answer": "Accepted payment methods include Visa, Mastercard, American Express, PayPal, and bank transfers."
+  },
+  {
+    "question": "How do I contact customer support?",
+    "ground_truth_contexts": [
+      "Customer support is available Monday through Friday, 9am-6pm EST. Contact us via email at support@example.com or call 1-800-555-0100."
+    ],
+    "reference_answer": "Customer support is available Monday-Friday 9am-6pm EST via email at support@example.com or by phone at 1-800-555-0100."
+  },
+  {
+    "question": "Is there a free trial available?",
+    "ground_truth_contexts": [
+      "A 14-day free trial is available for all subscription plans. No credit card is required to start the trial."
+    ],
+    "reference_answer": "Yes, a 14-day free trial is available with no credit card required."
+  },
+  {
+    "question": "What security certifications does the platform hold?",
+    "ground_truth_contexts": [
+      "The platform is SOC 2 Type II certified and ISO 27001 compliant. Annual penetration testing is conducted by a third-party firm."
+    ],
+    "reference_answer": "The platform holds SOC 2 Type II certification and ISO 27001 compliance, with annual third-party penetration testing."
+  },
+  {
+    "question": "Can I export my data?",
+    "ground_truth_contexts": [
+      "All user data can be exported in CSV or JSON format at any time from the account settings page. Data exports are processed within 24 hours."
+    ],
+    "reference_answer": "Yes, you can export all data in CSV or JSON format from account settings. Processing takes up to 24 hours."
+  },
+  {
+    "question": "What are the subscription plan limits?",
+    "ground_truth_contexts": [
+      "The Starter plan allows up to 5 users and 10GB storage. The Pro plan supports 25 users and 100GB. Enterprise plans have custom limits."
+    ],
+    "reference_answer": "Starter: 5 users, 10GB. Pro: 25 users, 100GB. Enterprise: custom limits."
+  },
+  {
+    "question": "How is pricing calculated?",
+    "ground_truth_contexts": [
+      "Pricing is based on the number of active users per month. Annual billing provides a 20% discount compared to monthly billing."
+    ],
+    "reference_answer": "Pricing is based on active users per month, with a 20% discount for annual billing."
+  }
+]
